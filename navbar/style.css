@@ -13,12 +13,15 @@
     align-items: center;
     padding: 15px 40px;
     font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    justify-content: space-between;
 }
 
 /* Logo */
 .logo {
     font-size: 24px;
     font-weight: bold;
+
+    
 }
 
 /* Navigation Links */
@@ -26,6 +29,7 @@
     list-style: none;
     display: flex;
     gap: 20px;
+    display: flex;
     
 }
 
@@ -36,8 +40,21 @@
     transition: color 0.3s;
     font-weight: lighter;
     
+    
 }
 
 .nav-links a:hover {
     color: #00bfff;
+}
+
+.whatsapp{
+    background-color: #25D366;
+    color: white;
+    border: none;
+    padding: 15px;
+    
+    position: fixed;
+    right: 20px;
+    bottom: 20px;
+   
 }
